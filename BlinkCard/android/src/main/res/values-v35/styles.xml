@@ -1,0 +1,6 @@
+<resources>
+  <!-- Opt out of Android 15 edge-to-edge enforcement for this Activity -->
+  <style name="Theme.MyApp.WindowOptOutEdgeToEdge" parent="@style/Theme.AppCompat.DayNight.NoActionBar">
+    <item name="android:windowOptOutEdgeToEdgeEnforcement">true</item>
+  </style>
+</resources>
